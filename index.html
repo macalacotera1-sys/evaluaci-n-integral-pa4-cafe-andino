@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Café Andino | Inicio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/estilos.css"/>
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-andino sticky-top" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Café Andino</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+          aria-controls="menuPrincipal" aria-expanded="false" aria-label="Alternar navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-1">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="procesos.html">Procesos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="productos.html">Productos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contacto.html">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Carrusel principal -->
+    <section aria-label="Galería principal de Café Andino">
+      <div id="carruselAndino" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carruselAndino" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Diapositiva 1: Cosecha de altura"></button>
+          <button type="button" data-bs-target="#carruselAndino" data-bs-slide-to="1" aria-label="Diapositiva 2: Tueste artesanal"></button>
+          <button type="button" data-bs-target="#carruselAndino" data-bs-slide-to="2" aria-label="Diapositiva 3: Cafés de especialidad"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=1400&q=80" class="d-block w-100 hero-slide-img" alt="Cafetos maduros en laderas andinas durante la cosecha" />
+            <div class="carousel-caption text-start pb-4">
+              <h1 class="text-white fw-bold">Café de altura cultivado con respeto andino</h1>
+              <p class="d-none d-md-block">Granos seleccionados sobre los 1,650 m s. n. m. con trazabilidad desde la finca.</p>
+              <a href="productos.html" class="btn btn-dorado btn-sm md:btn-md">Explorar catálogo</a>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1400&q=80" class="d-block w-100 hero-slide-img" alt="Taza de café recién preparado con crema dorada sobre mesa de madera" />
+            <div class="carousel-caption text-start pb-4">
+              <h2 class="text-white fw-bold">Tueste de precisión para cada perfil</h2>
+              <p class="d-none d-md-block">Resaltamos notas de panela, cacao y cítricos suaves en cada lote.</p>
+              <a href="procesos.html" class="btn btn-dorado">Ver procesos</a>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=1400&q=80" class="d-block w-100 hero-slide-img" alt="Granos de café tostados recién enfriados en bandeja" />
+            <div class="carousel-caption text-start pb-4">
+              <h2 class="text-white fw-bold">Abastecimiento constante para cafeterías y empresas</h2>
+              <p class="d-none d-md-block">Formatos en grano entero o molido con entregas programadas.</p>
+              <button type="button" class="btn btn-dorado" data-bs-toggle="modal" data-bs-target="#modalAccion" data-asunto="Solicitud de cotización">Solicitar cotización</button>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carruselAndino" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carruselAndino" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Siguiente</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Franja de indicadores -->
+    <section class="franja-indicadores py-4" aria-label="Indicadores clave">
+      <div class="container">
+        <div class="row g-4 text-center">
+          <div class="col-6 col-lg-3">
+            <div class="indicador-numero">1,800+ m</div>
+            <div class="small">Altitud promedio de cultivo</div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="indicador-numero">85+ pts</div>
+            <div class="small">Puntaje SCA en lotes selectos</div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="indicador-numero">140+</div>
+            <div class="small">Familias caficultoras aliadas</div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="indicador-numero">100%</div>
+            <div class="small">Trazabilidad por lote y cosecha</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tres tarjetas de servicios -->
+    <section class="py-5" aria-labelledby="titulo-servicios">
+      <div class="container">
+        <div class="mb-4 text-center">
+          <h2 id="titulo-servicios">Servicios para aliados y amantes del café</h2>
+          <p class="text-muted mb-0">Soluciones adaptadas a cafeterías, hoteles, oficinas y tiendas especializadas.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card card-andina h-100">
+              <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80" class="card-img-top card-img-top-andina" alt="Barista preparando espresso en máquina profesional" />
+              <div class="card-body d-flex flex-column">
+                <h3 class="h5 card-title">Suministro B2B y Cafeterías</h3>
+                <p class="card-text flex-grow-1">Abastecimiento continuo de café en grano o molido según tu método de extracción y volumen mensual.</p>
+                <a href="productos.html" class="btn btn-cafe mt-2">Ver presentaciones</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card card-andina h-100">
+              <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=80" class="card-img-top card-img-top-andina" alt="Cata de café con varias tazas alineadas para evaluación sensorial" />
+              <div class="card-body d-flex flex-column">
+                <h3 class="h5 card-title">Perfiles de Tueste a Medida</h3>
+                <p class="card-text flex-grow-1">Ajustamos curvas de tueste para espresso, filtrados o cold brew manteniendo consistencia en cada entrega.</p>
+                <a href="procesos.html" class="btn btn-cafe mt-2">Conocer el tueste</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card card-andina h-100">
+              <img src="https://images.unsplash.com/photo-1559525839-b184a4d698c7?auto=format&fit=crop&w=900&q=80" class="card-img-top card-img-top-andina" alt="Bolsas y muestras de café listas para evaluación de clientes" />
+              <div class="card-body d-flex flex-column">
+                <h3 class="h5 card-title">Muestras y Capacitación</h3>
+                <p class="card-text flex-grow-1">Envío de kits de degustación y asesoría básica de calibración y conservación para tu equipo.</p>
+                <button type="button" class="btn btn-cafe mt-2" data-bs-toggle="modal" data-bs-target="#modalAccion" data-asunto="Solicitud de muestras y asesoría">Solicitar información</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Nosotros -->
+    <section class="py-5 bg-white border-top border-bottom" aria-labelledby="titulo-nosotros">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-12 col-lg-6">
+            <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1000&q=80" class="img-fluid rounded-3 shadow-sm" alt="Taza de café caliente junto a granos enteros en un ambiente cálido" />
+          </div>
+          <div class="col-12 col-lg-6">
+            <h2 id="titulo-nosotros">Nosotros: origen andino y comercio justo</h2>
+            <p>En <strong>Café Andino</strong> trabajamos directamente con pequeños productores de zonas altas para preservar variedades tradicionales y prácticas agrícolas sostenibles.</p>
+            <p class="text-muted">Cada cosecha pasa por selección manual, secado controlado y pruebas de calidad antes de llegar a tu taza, honrando el esfuerzo de quienes cultivan la tierra.</p>
+            <a href="procesos.html" class="btn btn-outline-dark mt-2">Descubrir cómo trabajamos</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section class="py-5" aria-labelledby="titulo-testimonios">
+      <div class="container">
+        <div class="mb-4 text-center">
+          <h2 id="titulo-testimonios">Lo que dicen nuestros aliados</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-12 col-md-4">
+            <article class="card card-andina h-100 p-3">
+              <div class="card-body d-flex flex-column">
+                <p class="card-text flex-grow-1">“La regularidad del tueste nos permitió estandarizar nuestro espresso diario sin perder dulzor ni cuerpo.”</p>
+                <footer class="mt-3">
+                  <strong>Valeria Mendoza</strong><br />
+                  <span class="text-muted small">Cafetería Mirador, Cusco</span>
+                </footer>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-4">
+            <article class="card card-andina h-100 p-3">
+              <div class="card-body d-flex flex-column">
+                <p class="card-text flex-grow-1">“Recibimos las muestras a tiempo y la ficha de cada lote nos ayudó a elegir el perfil ideal para nuestros huéspedes.”</p>
+                <footer class="mt-3">
+                  <strong>Ricardo Paredes</strong><br />
+                  <span class="text-muted small">Hotel Valle Verde, Arequipa</span>
+                </footer>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-4">
+            <article class="card card-andina h-100 p-3">
+              <div class="card-body d-flex flex-column">
+                <p class="card-text flex-grow-1">“El café llega fresco, bien empacado y con un aroma que nuestro equipo y clientes notan desde el primer día.”</p>
+                <footer class="mt-3">
+                  <strong>Claudia Quispe</strong><br />
+                  <span class="text-muted small">Estudio Creativo Sur, Lima</span>
+                </footer>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Llamado a solicitar cotización -->
+    <section class="cta-andino py-5" aria-labelledby="titulo-cta-inicio">
+      <div class="container">
+        <div class="row g-3 align-items-center justify-content-between">
+          <div class="col-12 col-lg-8">
+            <h2 id="titulo-cta-inicio" class="mb-1">¿Buscas abastecer tu negocio con café de altura?</h2>
+            <p class="mb-0 text-muted">Solicita una cotización personalizada según volumen mensual, presentación y frecuencia de entrega.</p>
+          </div>
+          <div class="col-12 col-lg-auto d-flex flex-wrap gap-2">
+            <button type="button" class="btn btn-dorado btn-lg" data-bs-toggle="modal" data-bs-target="#modalAccion" data-asunto="Solicitud de cotización">Solicitar cotización</button>
+            <a href="#contacto" class="btn btn-cafe btn-lg">Ir a contacto</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer id="contacto" class="footer-andino pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <h3 class="h5 text-white">Café Andino</h3>
+          <p class="small mb-2">Cultivo responsable en altura, tueste controlado y atención directa para clientes particulares y comerciales.</p>
+          <p class="small mb-0"><strong>Horario:</strong> Lun a Sáb, 8:00 a. m. – 6:00 p. m.</p>
+        </div>
+        <div class="col-12 col-md-4">
+          <h3 class="h5 text-white">Navegación</h3>
+          <ul class="list-unstyled small">
+            <li class="mb-1"><a href="index.html">Inicio</a></li>
+            <li class="mb-1"><a href="procesos.html">Procesos</a></li>
+            <li class="mb-1"><a href="productos.html">Productos</a></li>
+            <li class="mb-1"><a href="#contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-4">
+          <h3 class="h5 text-white">Contacto directo</h3>
+          <p class="small mb-1"><strong>Correo:</strong> comercial@cafeandino.pe</p>
+          <p class="small mb-1"><strong>Teléfono:</strong> +51 984 555 210</p>
+          <p class="small mb-3"><strong>Planta y tienda:</strong> Av. Los Andes 420, Lima</p>
+          <button type="button" class="btn btn-outline-dorado btn-sm" data-bs-toggle="modal" data-bs-target="#modalAccion" data-asunto="Consulta general">Escribir mensaje rápido</button>
+        </div>
+      </div>
+      <hr class="border-secondary my-4" />
+      <p class="small text-center mb-0">© 2026 Café Andino. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Modal reutilizable para cotización / contacto -->
+  <div class="modal fade" id="modalAccion" tabindex="-1" aria-labelledby="modalAccionTitulo" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-dark text-white">
+          <h2 class="modal-title h5 text-white" id="modalAccionTitulo">Contacto y Cotizaciones</h2>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <form id="formModalAccion">
+          <div class="modal-body">
+            <div class="mb-3">
+              <label for="asuntoInput" class="form-label">Motivo</label>
+              <input type="text" class="form-control" id="asuntoInput" value="Solicitud de cotización" required />
+            </div>
+            <div class="mb-3">
+              <label for="nombreInput" class="form-label">Nombre completo</label>
+              <input type="text" class="form-control" id="nombreInput" placeholder="Ej. Lucía Ramos" required />
+            </div>
+            <div class="mb-3">
+              <label for="correoInput" class="form-label">Correo electrónico</label>
+              <input type="email" class="form-control" id="correoInput" placeholder="correo@ejemplo.com" required />
+            </div>
+            <div class="mb-0">
+              <label for="mensajeInput" class="form-label">Detalles</label>
+              <textarea class="form-control" id="mensajeInput" rows="3" placeholder="Indica producto, cantidad estimada o fecha preferida..." required></textarea>
+            </div>
+            <div id="confirmacionModal" class="alert alert-success mt-3 d-none mb-0" role="status">
+              Solicitud registrada. Nuestro equipo se pondrá en contacto contigo a la brevedad.
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+            <button type="submit" class="btn btn-dorado">Enviar solicitud</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const modalEl = document.getElementById("modalAccion");
+    modalEl.addEventListener("show.bs.modal", (event) => {
+      const trigger = event.relatedTarget;
+      const asunto = trigger?.getAttribute("data-asunto") || "Solicitud de cotización";
+      document.getElementById("asuntoInput").value = asunto;
+      document.getElementById("confirmacionModal").classList.add("d-none");
+    });
+    document.getElementById("formModalAccion").addEventListener("submit", (e) => {
+      e.preventDefault();
+      document.getElementById("confirmacionModal").classList.remove("d-none");
+    });
+  </script>
+</body>
+</html>
